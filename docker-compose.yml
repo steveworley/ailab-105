@@ -1,0 +1,14 @@
+services:
+  python:
+    build:
+      dockerfile: Dockerfile
+      context: .
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
+      OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT: "true"
+    networks:
+      - aspire-network
+
+networks:
+  aspire-network:
+    external: true

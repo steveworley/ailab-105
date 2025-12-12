@@ -1,0 +1,4 @@
+google-genai
+opentelemetry-sdk
+opentelemetry-exporter-otlp-proto-grpc
+opentelemetry-instrumentation-google-generativeai
